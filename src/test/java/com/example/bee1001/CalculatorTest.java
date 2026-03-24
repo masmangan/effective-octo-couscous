@@ -11,7 +11,7 @@ class CalculatorTests {
     @DisplayName("10 + 9 = 19")
     void addsTwoNumbers() {
         Calculator calculator = new Calculator();
-        assertEquals(109, calculator.add(10, 9), "10 + 9 should equal 19");
+        assertEquals(19, calculator.add(10, 9), "10 + 9 should equal 19");
     }
 
 }
