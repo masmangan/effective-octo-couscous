@@ -13,9 +13,7 @@ class Bee1005Test {
         "10.0, 10.0, 10.00000"
     )
     fun `Testar a media entre dois numeros`(a: Double, b: Double, expected: Double) {
-        val df = DecimalFormat("#.#####")
         val result = AverageCalculator.calculate(a,b)
         assertEquals(expected, result, 0.00001)
-        println("average($a, $b) = ${df.format(result)}")
     }
 }
